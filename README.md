@@ -22,7 +22,7 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 - **[Construtor de Presell](https://github.com/Andre-gith/Construtor-de-Presell)** — criação e gerenciamento de páginas de pré-venda.
 - **[Laço — Wedding Photo App](https://github.com/Andre-gith/wedding-photo-app)** — galeria de fotos de eventos acessada por QR Code.
 - **[Portfólio](https://portifolio-andre-felipe.netlify.app/)** — [código-fonte](https://github.com/Andre-gith/portifolio-andre-felipe).
-- **[Academia Big House](https://github.com/Andre-gith/Academia-Big-House)** — site institucional e protótipo de CRM.
+- **[Academia Big House](https://github.com/Andre-gith/Academia-Big-House)** — projeto de cliente: site institucional e protótipo de CRM.
 
 ---
 
