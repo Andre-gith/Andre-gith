@@ -14,6 +14,17 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 
 ---
 
+### 🌟 Projetos em destaque
+
+- **[Nota de Banca](https://github.com/Andre-gith/simulador-concursos)** — simulados com correção baseada nas regras das bancas.
+- **[Laço — Wedding Photo App](https://github.com/Andre-gith/wedding-photo-app)** — galeria de fotos de eventos acessada por QR Code.
+- **[Portfólio](https://portifolio-andre-felipe.netlify.app/)** — [código-fonte](https://github.com/Andre-gith/portifolio-andre-felipe).
+- **[Construtor de Presell](https://github.com/Andre-gith/Construtor-de-Presell)** — criação e gerenciamento de páginas de pré-venda.
+- **[Academia Big House](https://github.com/Andre-gith/Academia-Big-House)** — site institucional e protótipo de CRM.
+- **[API de Gerenciamento de Tarefas](https://github.com/Andre-gith/api-gerenciamento-tarefas)** — API REST para operações de tarefas.
+
+---
+
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
@@ -27,9 +38,16 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 
 <div align="center">
   <img alt="JavaScript" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img alt="TypeScript" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
+  <img alt="Node.js" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  <img alt="React" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img alt="HTML5" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img alt="CSS3" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img alt="PostgreSQL" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img alt="Docker" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
 </div>
+
+<p align="center">Também trabalho com Next.js, Express, NestJS, Prisma e APIs REST.</p>
 
 ---
 
@@ -37,6 +55,12 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 - Desenvolvimento de projetos pessoais e acadêmicos com foco em back-end e fundamentos web
 - Aplicação de boas práticas, organização de código e controle de versão com Git
 - Aprendizado contínuo por meio de estudos e projetos práticos
+
+---
+
+### 📫 Contato
+
+[Portfólio](https://portifolio-andre-felipe.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/andrefeliperosa) · [E-mail](mailto:andre.felipe.rosa@hotmail.com)
 
 ---
 
