@@ -16,12 +16,13 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 
 ### 🌟 Projetos em destaque
 
+- **Khora (projeto acadêmico em equipe)** — contribuição no backend: [API Turma](https://github.com/fivamkhora/api-turma) · [API Avaliação](https://github.com/fivamkhora/api-avaliacao).
 - **[Nota de Banca](https://github.com/Andre-gith/simulador-concursos)** — simulados com correção baseada nas regras das bancas.
+- **[API de Gerenciamento de Tarefas](https://github.com/Andre-gith/api-gerenciamento-tarefas)** — API REST para operações de tarefas.
+- **[Construtor de Presell](https://github.com/Andre-gith/Construtor-de-Presell)** — criação e gerenciamento de páginas de pré-venda.
 - **[Laço — Wedding Photo App](https://github.com/Andre-gith/wedding-photo-app)** — galeria de fotos de eventos acessada por QR Code.
 - **[Portfólio](https://portifolio-andre-felipe.netlify.app/)** — [código-fonte](https://github.com/Andre-gith/portifolio-andre-felipe).
-- **[Construtor de Presell](https://github.com/Andre-gith/Construtor-de-Presell)** — criação e gerenciamento de páginas de pré-venda.
 - **[Academia Big House](https://github.com/Andre-gith/Academia-Big-House)** — site institucional e protótipo de CRM.
-- **[API de Gerenciamento de Tarefas](https://github.com/Andre-gith/api-gerenciamento-tarefas)** — API REST para operações de tarefas.
 
 ---
 
