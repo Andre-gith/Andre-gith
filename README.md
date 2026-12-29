@@ -17,8 +17,8 @@ Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos p
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" alt="Cartão com estatísticas do perfil de André no GitHub" src="https://github-readme-stats.vercel.app/api?username=Andre-gith&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" alt="Linguagens mais usadas nos repositórios de André" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-gith&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="180" alt="Resumo do GitHub: repositórios públicos, estrelas e seguidores" src="https://raw.githubusercontent.com/Andre-gith/Andre-gith/output/github-profile-stats.svg" />
+  <img height="180" alt="Distribuição das linguagens nos repositórios públicos" src="https://raw.githubusercontent.com/Andre-gith/Andre-gith/output/github-profile-languages.svg" />
 </div>
 
 ---
