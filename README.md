@@ -1,24 +1,24 @@
-## 👋 Olá, eu sou o André
+## 👋 Olá, eu sou o André Felipe
 
-🎓 Graduado em **Análise de Sistemas** pela **Estácio**  
-📚 Pós-graduação em **Full Stack** pela **FIAP** *(em andamento)*
+- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas** pela **Estácio de Sá**
+- 🎓 Pós-graduação em **Full Stack Development** pela **FIAP**, concluída em 2026
 
-📜 Formação prática estruturada pela FIAP:
-- **Fase 1:** Projetos e No Code  
-- **Fase 2:** Backend e Qualidade de Software
-- **Fase 3:** FrontEnd
+📜 Formação prática da FIAP:
+- **Fase 1:** Projetos e No-code
+- **Fase 2:** Back-end e Qualidade de Software
+- **Fase 3:** Front-end
 - **Fase 4:** Mobile
-- **Fase 5:** Microserviços e Cloud
+- **Fase 5:** Microsserviços e Cloud
 
-Desenvolvedor focado em consolidar fundamentos sólidos de programação, boas práticas de desenvolvimento e construção de projetos práticos, com evolução técnica contínua.
+Desenvolvedor Full Stack Júnior, com ênfase em back-end. Desenvolvo projetos pessoais e acadêmicos, aplicando boas práticas e aprimorando continuamente minhas habilidades técnicas.
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Andre-gith&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-gith&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="180em" alt="Cartão com estatísticas do perfil de André no GitHub" src="https://github-readme-stats.vercel.app/api?username=Andre-gith&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" alt="Linguagens mais usadas nos repositórios de André" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-gith&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
 
 ---
@@ -34,9 +34,9 @@ Desenvolvedor focado em consolidar fundamentos sólidos de programação, boas p
 ---
 
 ### 📌 Atuação atual
-- Desenvolvimento de projetos práticos com foco em backend e fundamentos web
+- Desenvolvimento de projetos pessoais e acadêmicos com foco em back-end e fundamentos web
 - Aplicação de boas práticas, organização de código e controle de versão com Git
-- Evolução contínua por meio de estudos e projetos aplicados
+- Aprendizado contínuo por meio de estudos e projetos práticos
 
 ---
 
