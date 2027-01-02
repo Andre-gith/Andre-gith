@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-labelledby="title description">
+    <title id="title">Resumo do GitHub de Andre-gith</title>
+    <desc id="description">Quantidade de repositórios públicos, estrelas e seguidores.</desc>
+    <rect x="1" y="1" width="478" height="178" rx="12" fill="#1a1b27" stroke="#414868"/>
+    <text x="20" y="34" fill="#c0caf5" font-family="Arial, sans-serif" font-size="16" font-weight="700">Resumo do GitHub</text>
+    
+                <rect x="18" y="58" width="140" height="98" rx="8" fill="#24283b"/>
+                <text x="30" y="88" fill="#a9b1d6" font-size="12">Repositórios públicos</text>
+                <text x="30" y="128" fill="#c0caf5" font-size="26" font-weight="700">25</text>
+            
+                <rect x="170" y="58" width="140" height="98" rx="8" fill="#24283b"/>
+                <text x="182" y="88" fill="#a9b1d6" font-size="12">Estrelas</text>
+                <text x="182" y="128" fill="#c0caf5" font-size="26" font-weight="700">0</text>
+            
+                <rect x="322" y="58" width="140" height="98" rx="8" fill="#24283b"/>
+                <text x="334" y="88" fill="#a9b1d6" font-size="12">Seguidores</text>
+                <text x="334" y="128" fill="#c0caf5" font-size="26" font-weight="700">9</text>
+            
+</svg>
